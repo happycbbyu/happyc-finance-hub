@@ -1,5 +1,5 @@
 {
- "crawledAt": "2026-11-29 02:23 KST",
+ "crawledAt": "2026-11-29 11:55 KST",
  "summary": {
   "isa": 13,
   "pension": 21,
@@ -3770,20 +3770,20 @@
    "firstSeen": "2026-11-23"
   },
   {
-   "id": "ec51b3adf9",
+   "id": "674d18a952",
    "institution": "NH농협은행",
    "type": "은행",
    "categories": [
     "other"
    ],
-   "title": "좋아요 26",
+   "title": "좋아요 27",
    "start": "",
    "end": "2026.11.30",
    "benefitHints": [],
    "desc": "1",
    "url": "https://banking.nonghyup.com/servlet/IPNLP5611R.view",
    "listUrl": "https://banking.nonghyup.com/servlet/IPNLP5611R.view",
-   "firstSeen": "2026-11-28"
+   "firstSeen": "2026-11-29"
   },
   {
    "id": "d6720a6818",
@@ -4599,6 +4599,22 @@
    "firstSeen": "2026-11-01"
   },
   {
+   "id": "a4e299e0c4",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "K-패스 카드 발급하고5천원 캐시백 받자! 준법감시인 심의필. 2026-H-4909심의일자 2026.11.16 유효기일",
+   "start": "2026.11.16",
+   "end": "2026.11.30",
+   "benefitHints": [],
+   "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-11-29"
+  },
+  {
    "id": "4439df952b",
    "institution": "BNK경남은행",
    "type": "은행",
@@ -4753,22 +4769,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "415ef373d1",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "경남은행 BC카드울산 라운딩 할인받자! 준법감시인 심의필. 2026-H-4882심의일자 2026.11.09 유효기일",
-   "start": "2026.11.09",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-11-28"
-  },
-  {
    "id": "e9f4102370",
    "institution": "BNK경남은행",
    "type": "은행",
@@ -4779,10 +4779,26 @@
    "start": "2026.11.12",
    "end": "2026.12.31",
    "benefitHints": [],
-   "desc": "마감임박이벤트 놓친 이벤트가 있다면 지금이 바로 참여 기회!",
+   "desc": "",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "415ef373d1",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "경남은행 BC카드울산 라운딩 할인받자! 준법감시인 심의필. 2026-H-4882심의일자 2026.11.09 유효기일",
+   "start": "2026.11.09",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "마감임박이벤트 놓친 이벤트가 있다면 지금이 바로 참여 기회!",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-11-28"
   },
   {
    "id": "fa0b17723e",
@@ -4815,22 +4831,6 @@
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "firstSeen": "2026-11-29"
-  },
-  {
-   "id": "0b861273ce",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "올해도 함께모바일뱅킹 감사제 준법감시인 심의필. 2026-H-4853심의일자 2026.10.29 유효기일",
-   "start": "2026.10.29",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-11-27"
   },
   {
    "id": "fd86c3e5bb",
