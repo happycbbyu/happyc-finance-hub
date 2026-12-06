@@ -1,12 +1,12 @@
 {
- "crawledAt": "2026-12-06 12:02 KST",
+ "crawledAt": "2026-12-07 02:40 KST",
  "summary": {
   "isa": 9,
   "pension": 13,
   "irp": 13,
-  "cma": 3,
-  "savings": 16,
-  "other": 177
+  "cma": 4,
+  "savings": 17,
+  "other": 176
  },
  "sources": [
   {
@@ -61,7 +61,7 @@
    "ok": true,
    "error": "",
    "note": "",
-   "count": 11
+   "count": 10
   },
   {
    "name": "키움증권",
@@ -70,7 +70,7 @@
    "ok": true,
    "error": "",
    "note": "",
-   "count": 35
+   "count": 36
   },
   {
    "name": "신한투자증권",
@@ -481,22 +481,6 @@
    "firstSeen": "2026-10-31"
   },
   {
-   "id": "02b9a56a8e",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "쇼핑적립서비스 OPEN 이벤트 오늘종료",
-   "start": "2026.09.28",
-   "end": "2026.12.06",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-06"
-  },
-  {
    "id": "2f725f9951",
    "institution": "하나증권",
    "type": "증권사",
@@ -510,7 +494,7 @@
     "최대 4만원"
    ],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=721&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=721&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -526,7 +510,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=725&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=725&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -542,7 +526,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=723&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=723&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -558,7 +542,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=722&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=722&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -574,7 +558,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=720&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=720&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -590,7 +574,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=709&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=709&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -606,7 +590,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=697&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=697&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -622,7 +606,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=696&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=696&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -638,7 +622,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=666&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=666&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -654,7 +638,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "사이드바 열기",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=648&startDate=00000000&endDate=20261206&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=648&startDate=00000000&endDate=20261207&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -854,22 +838,6 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "d58827fede",
-   "institution": "키움증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "원스크린 주문 화면 안내페이지",
-   "start": "2026.10.15",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "원스크린 주문 화면 안내페이지",
-   "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "firstSeen": "2026-12-06"
-  },
-  {
    "id": "e400181e18",
    "institution": "키움증권",
    "type": "증권사",
@@ -897,6 +865,22 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "미국주식선물 Q&A",
+   "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
+   "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "d58827fede",
+   "institution": "키움증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "원스크린 주문 화면 안내페이지",
+   "start": "2026.10.15",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "원스크린 주문 화면 안내페이지",
    "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "firstSeen": "2026-12-06"
@@ -1077,6 +1061,23 @@
    "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "d64e893ac3",
+   "institution": "키움증권",
+   "type": "증권사",
+   "categories": [
+    "cma",
+    "savings"
+   ],
+   "title": "발행어음 특판 안내 페이지",
+   "start": "2026.12.07",
+   "end": "2027.01.14",
+   "benefitHints": [],
+   "desc": "발행어음 특판 안내 페이지",
+   "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
+   "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
+   "firstSeen": "2026-12-07"
   },
   {
    "id": "f67abc3988",
@@ -3342,7 +3343,7 @@
    ],
    "title": "매주 200만원 받을 주인공 찾습니다.창립 59주년 기념",
    "start": "",
-   "end": "2026.12.06",
+   "end": "2026.12.07",
    "benefitHints": [
     "200만원",
     "59주"
@@ -3533,36 +3534,22 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "415ef373d1",
+   "id": "e7906ee1a6",
    "institution": "BNK경남은행",
    "type": "은행",
    "categories": [
     "other"
    ],
-   "title": "경남은행 BC카드울산 라운딩 할인받자! 준법감시인 심의필. 2026-H-4882심의일자 2026.11.09 유효기일",
-   "start": "2026.11.09",
+   "title": "카드 자동납부로 편하게!최대 4.5만원 할인까지! 준법감시인 심의필. 2026-H-4704심의일자 2026.10.01 유효기일",
+   "start": "2026.10.01",
    "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "a7227f2eff",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
+   "benefitHints": [
+    "최대 4.5만원"
    ],
-   "title": "공공배달앱 먹깨비더 커진 입점혜택! 준법감시인 심의필. 2026-H-4640심의일자 2026.09.18 유효기일",
-   "start": "2026.09.18",
-   "end": "2026.12.31",
-   "benefitHints": [],
    "desc": "",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-07"
   },
   {
    "id": "5e687084a1",
@@ -3575,10 +3562,26 @@
    "start": "2026.11.16",
    "end": "2026.12.31",
    "benefitHints": [],
-   "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
+   "desc": "",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "e9f4102370",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "LG전자 Privilege경남은행 연회비 캐시백 준법감시인 심의필. 2026-H-4902심의일자 2026.11.12 유효기일",
+   "start": "2026.11.12",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-07"
   },
   {
    "id": "6f4f69a071",
