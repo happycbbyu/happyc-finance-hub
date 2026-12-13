@@ -1,12 +1,12 @@
 {
- "crawledAt": "2026-12-12 20:46 KST",
+ "crawledAt": "2026-12-13 09:53 KST",
  "summary": {
-  "isa": 11,
-  "pension": 14,
+  "isa": 10,
+  "pension": 12,
   "irp": 15,
   "cma": 4,
-  "savings": 18,
-  "other": 172
+  "savings": 16,
+  "other": 157
  },
  "sources": [
   {
@@ -139,10 +139,10 @@
    "name": "한화투자증권",
    "type": "증권사",
    "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 18
+   "count": 0
   },
   {
    "name": "iM증권",
@@ -509,7 +509,7 @@
     "최대 4만원"
    ],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=721&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=721&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -525,7 +525,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=725&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=725&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -541,7 +541,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=723&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=723&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -557,7 +557,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=722&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=722&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -573,7 +573,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=720&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=720&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -589,7 +589,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=709&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=709&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -605,7 +605,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=697&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=697&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -621,7 +621,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=696&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=696&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -637,7 +637,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=666&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=666&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -653,7 +653,7 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "사이드바 열기",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=648&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=648&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-06"
   },
@@ -685,7 +685,7 @@
    "end": "2027.01.31",
    "benefitHints": [],
    "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=727&startDate=00000000&endDate=20261212&searchType=&curPage=1",
+   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=727&startDate=00000000&endDate=20261213&searchType=&curPage=1",
    "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
    "firstSeen": "2026-12-09"
   },
@@ -1796,296 +1796,6 @@
    "desc": "교보증권 인스타그램 팔로우해요 안내",
    "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
    "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-09-24"
-  },
-  {
-   "id": "9bf38d46f4",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "바로가기 메뉴 본문 바로가기 하위메뉴 바로가기 웹접근성 안내(센스리더 이용가이드)",
-   "start": "2026.12.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-10-01"
-  },
-  {
-   "id": "6ad4dc218c",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "주식대출 갈아타기",
-   "start": "2026.12.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "주식대출 갈아타기 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-12-01"
-  },
-  {
-   "id": "3bd1f74f12",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "주식대출 갈아타기 이벤트",
-   "start": "2026.11.09",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-12-01"
-  },
-  {
-   "id": "31eb8f9a3d",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "[영업점] 주식입고",
-   "start": "2026.11.09",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "[영업점] 주식입고 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-09"
-  },
-  {
-   "id": "a38f94677f",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "[영업점] 주식입고 이벤트",
-   "start": "2026.11.04",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-09"
-  },
-  {
-   "id": "fe0874c4d7",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "장외채권",
-   "start": "2026.11.04",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "장외채권 이벤트",
-   "url": "https://www.hanwhawm.com/main/finance/inbond/FI431_1.cmd",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-04"
-  },
-  {
-   "id": "1d38550e5b",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "장외채권 이벤트",
-   "start": "2026.11.04",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-04"
-  },
-  {
-   "id": "d3b35352b5",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "비대면 국내주식 입고",
-   "start": "2026.11.04",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "비대면 국내주식 입고 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-04"
-  },
-  {
-   "id": "0c9fe28d9f",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "isa"
-   ],
-   "title": "[비대면] 중개형 ISA계좌",
-   "start": "2026.11.04",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "[비대면] 중개형 ISA계좌 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-04"
-  },
-  {
-   "id": "b35aed3669",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "연금상담센터 오픈",
-   "start": "2026.11.02",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "연금상담센터 오픈 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-03"
-  },
-  {
-   "id": "d1b750f89f",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "연금상담센터 오픈 이벤트",
-   "start": "2026.11.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-03"
-  },
-  {
-   "id": "c5759aa5ef",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "비대면 계좌개설",
-   "start": "2026.11.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "비대면 계좌개설 이벤트",
-   "url": "https://www.hanwhawm.com/nftf/main/index.cmd",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-01"
-  },
-  {
-   "id": "e61f1e70b9",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "비대면 계좌개설 이벤트",
-   "start": "2026.10.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-11-01"
-  },
-  {
-   "id": "28667af2ff",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "pension",
-    "savings"
-   ],
-   "title": "연금저축 수수료 인하",
-   "start": "2026.10.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "연금저축 수수료 인하 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-10-13"
-  },
-  {
-   "id": "4a76e6870d",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "pension",
-    "savings"
-   ],
-   "title": "연금저축 PLUS ETF 순매수/모으기",
-   "start": "2026.10.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "연금저축 PLUS ETF 순매수/모으기 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-10-13"
-  },
-  {
-   "id": "7161ce8526",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "한화LIFEPLUS TDF 순매수",
-   "start": "2026.10.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "한화LIFEPLUS TDF 순매수 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-10-13"
-  },
-  {
-   "id": "9598c66a8b",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "연금 순입금",
-   "start": "2026.10.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "연금 순입금 이벤트",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "firstSeen": "2026-10-13"
-  },
-  {
-   "id": "89fb5affee",
-   "institution": "한화투자증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "한화투자증권 준법감시인 심사필 제2026-430호( ) 심의내용 임의변경 사용을 엄격히 금지합니다.",
-   "start": "2026.08.28",
-   "end": "2027.08.27",
-   "benefitHints": [],
-   "desc": "CCM 인증 마크",
-   "url": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
-   "listUrl": "https://www.hanwhawm.com/main/bbs/index.cmd?vc_bid=event&mode=center&gtab=1",
    "firstSeen": "2026-09-24"
   },
   {
@@ -3495,7 +3205,7 @@
    ],
    "title": "개인형IRP 연말정산 골든타임!iM뱅크와 13월의 보너스 받기",
    "start": "",
-   "end": "2027.02.25",
+   "end": "2027.02.26",
    "benefitHints": [],
    "desc": "개인형IRP 대고객 이벤트",
    "url": "https://mbanking.imbank.co.kr/react/benefit/events",
@@ -3567,38 +3277,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "415ef373d1",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "경남은행 BC카드울산 라운딩 할인받자! 준법감시인 심의필. 2026-H-4882심의일자 2026.11.09 유효기일",
-   "start": "2026.11.09",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "5e687084a1",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "K-패스 카드 신규발급하고5천원 캐시백 받자! 준법감시인 심의필. 2026-H-4916심의일자 2026.11.16 유효기일",
-   "start": "2026.11.16",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-08"
-  },
-  {
    "id": "e9f4102370",
    "institution": "BNK경남은행",
    "type": "은행",
@@ -3609,10 +3287,46 @@
    "start": "2026.11.12",
    "end": "2026.12.31",
    "benefitHints": [],
-   "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
+   "desc": "",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "e7906ee1a6",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "카드 자동납부로 편하게!최대 4.5만원 할인까지! 준법감시인 심의필. 2026-H-4704심의일자 2026.10.01 유효기일",
+   "start": "2026.10.01",
+   "end": "2026.12.31",
+   "benefitHints": [
+    "최대 4.5만원"
+   ],
+   "desc": "",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "080a7a1e34",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "모두의그린카드 발급하고연회비 1만원 캐시백 준법감시인 심의필. 2026-H-4733심의일자 2026.10.07 유효기일",
+   "start": "2026.10.07",
+   "end": "2026.12.31",
+   "benefitHints": [
+    "1만원"
+   ],
+   "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-13"
   },
   {
    "id": "6f4f69a071",
