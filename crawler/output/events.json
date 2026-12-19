@@ -1,12 +1,12 @@
 {
- "crawledAt": "2026-12-19 00:37 KST",
+ "crawledAt": "2026-12-19 10:05 KST",
  "summary": {
   "isa": 9,
-  "pension": 13,
-  "irp": 11,
+  "pension": 12,
+  "irp": 10,
   "cma": 4,
-  "savings": 17,
-  "other": 160
+  "savings": 16,
+  "other": 156
  },
  "sources": [
   {
@@ -121,10 +121,10 @@
    "name": "유안타증권",
    "type": "증권사",
    "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 6
+   "count": 0
   },
   {
    "name": "교보증권",
@@ -1335,111 +1335,6 @@
    "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "f93c7fd58c",
-   "institution": "유안타증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "Everyday 이벤트 매일 주식쿠폰 5만원(선착순) 신규/휴면고객 조건 충족 시 증정(쿠폰받기 필수) DATE 자세히보기",
-   "start": "2026.06.01",
-   "end": "2026.12.30",
-   "benefitHints": [
-    "5만원"
-   ],
-   "desc": "국내주식 Everyday 이벤트",
-   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "bd202b1b84",
-   "institution": "유안타증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "유안타체크카드 리프레시 캐시백 릴레이 [시즌2] 백화점/아울렛 7천원, 패션 6천원, 올리브영 4천원 전원실적 상관없이, 블랙or핑크(신규/기존)로 업종별 최소금액 결제시 DATE 자세히보기",
-   "start": "2026.11.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "유안타체크카드 리프레시 캐시백 릴레이 [시즌2]",
-   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "76f5d8ddb5",
-   "institution": "유안타증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "국내파생 온라인 매매수수료 우대 이벤트 국내파생 신규/휴면 고객이라면? 90일간 주/야간 온라인 매매수수료 우대!(이벤트 신청 필수) DATE 자세히보기",
-   "start": "2026.09.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "국내파생 온라인 매매수수료 우대 이벤트",
-   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "c034e79e66",
-   "institution": "유안타증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "온라인 거래수수료 특별우대 (365일) 신규/휴면고객 (이벤트 신청 필수) 코스피/코스닥 0.0036396% ETF/ETN/ELW 0.0042087% DATE 자세히보기",
-   "start": "2026.07.10",
-   "end": "2026.12.31",
-   "benefitHints": [
-    "0.0036396%",
-    "0.0042087%"
-   ],
-   "desc": "온라인 거래수수료 특별우대 (365일)",
-   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "cda9804954",
-   "institution": "유안타증권",
-   "type": "증권사",
-   "categories": [
-    "pension",
-    "savings"
-   ],
-   "title": "연금저축 개설/입금 이벤트 연금저축계좌 처음 만들거나 이미 보유한 분이라면 누구나! 미성년 고객이 계좌 만들면 5천원 더 드려요! DATE 자세히보기",
-   "start": "2026.12.18",
-   "end": "2027.02.28",
-   "benefitHints": [],
-   "desc": "연금저축 개설/입금 이벤트",
-   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "caed8b337d",
-   "institution": "유안타증권",
-   "type": "증권사",
-   "categories": [
-    "irp"
-   ],
-   "title": "IRP 개설/납입 이벤트 IRP계좌 처음 만들거나 이미 보유한 분이라면 누구나! 계좌 만들고 1만원 이상 납입하면 커피 100% 드려요 DATE 자세히보기",
-   "start": "2026.12.07",
-   "end": "2027.02.28",
-   "benefitHints": [
-    "1만원",
-    "100%"
-   ],
-   "desc": "IRP 개설/납입 이벤트",
-   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "firstSeen": "2026-12-17"
   },
   {
    "id": "d239bfeb05",
@@ -3260,24 +3155,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "e7906ee1a6",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "카드 자동납부로 편하게!최대 4.5만원 할인까지! 준법감시인 심의필. 2026-H-4704심의일자 2026.10.01 유효기일",
-   "start": "2026.10.01",
-   "end": "2026.12.31",
-   "benefitHints": [
-    "최대 4.5만원"
-   ],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-19"
-  },
-  {
    "id": "e9f4102370",
    "institution": "BNK경남은행",
    "type": "은행",
@@ -3304,6 +3181,24 @@
    "start": "2026.11.09",
    "end": "2026.12.31",
    "benefitHints": [],
+   "desc": "",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "080a7a1e34",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "모두의그린카드 발급하고연회비 1만원 캐시백 준법감시인 심의필. 2026-H-4733심의일자 2026.10.07 유효기일",
+   "start": "2026.10.07",
+   "end": "2026.12.31",
+   "benefitHints": [
+    "1만원"
+   ],
    "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
