@@ -1,12 +1,12 @@
 {
- "crawledAt": "2026-12-20 09:34 KST",
+ "crawledAt": "2026-12-21 00:05 KST",
  "summary": {
-  "isa": 9,
-  "pension": 13,
-  "irp": 11,
+  "isa": 8,
+  "pension": 12,
+  "irp": 8,
   "cma": 4,
-  "savings": 17,
-  "other": 159
+  "savings": 16,
+  "other": 140
  },
  "sources": [
   {
@@ -58,10 +58,10 @@
    "name": "하나증권",
    "type": "증권사",
    "url": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 12
+   "count": 0
   },
   {
    "name": "키움증권",
@@ -70,14 +70,14 @@
    "ok": true,
    "error": "",
    "note": "",
-   "count": 40
+   "count": 38
   },
   {
    "name": "신한투자증권",
    "type": "증권사",
    "url": "https://m.shinhansec.com/mweb/anev/evnt/aevnt0001?tab=1",
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "ok": true,
+   "error": "페이지 내용이 거의 없음 — URL 변경/차단 확인 필요",
    "note": "",
    "count": 0
   },
@@ -202,10 +202,10 @@
    "name": "KB국민은행",
    "type": "은행",
    "url": "https://omoney.kbstar.com/quics?page=C016559",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 1
+   "count": 0
   },
   {
    "name": "신한은행",
@@ -229,10 +229,10 @@
    "name": "하나은행",
    "type": "은행",
    "url": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 10
+   "count": 0
   },
   {
    "name": "NH농협은행",
@@ -496,232 +496,6 @@
    "firstSeen": "2026-10-31"
   },
   {
-   "id": "2f725f9951",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "웰컴쿠폰 최대 4만원 혜택",
-   "start": "2026.11.12",
-   "end": "2026.12.30",
-   "benefitHints": [
-    "최대 4만원"
-   ],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=721&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "be700ac212",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "로보트 태권브이 여의도 출동 V-대작전!",
-   "start": "2026.11.19",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=725&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "bbe9b1a17f",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "MOVING카드 추가 적립 이벤트",
-   "start": "2026.11.11",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=723&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "92d98fcc35",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "계좌개설 이벤트",
-   "start": "2026.11.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=722&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "ac26d8158c",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "ETF 자산모으기 이벤트",
-   "start": "2026.11.20",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=720&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "7070f0871c",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "대여서비스 신규가입 이벤트",
-   "start": "2026.09.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=709&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "b0bfced700",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "irp"
-   ],
-   "title": "IRP 신규 & 순증 이벤트",
-   "start": "2026.07.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=697&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "33b667782c",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "pension"
-   ],
-   "title": "개인연금 순증 이벤트",
-   "start": "2026.07.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=696&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "5e32d15ca0",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "상승률 상위 맞히기 이벤트",
-   "start": "2026.03.26",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=666&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "db19de57db",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "휴면 손님 혜택 이벤트",
-   "start": "2026.09.16",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "사이드바 열기",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=648&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "fb676b73fc",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "화면 확대 / 축소 방법 안내",
-   "start": "2026.12.08",
-   "end": "2027.01.31",
-   "benefitHints": [],
-   "desc": "이벤트",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "5f22a25a34",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "isa"
-   ],
-   "title": "ISA 이벤트",
-   "start": "2026.12.08",
-   "end": "2027.01.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=727&startDate=00000000&endDate=20261220&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "711161fcc5",
-   "institution": "키움증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "키움 DRX LoL 사인회 응모 이벤트",
-   "start": "2026.12.10",
-   "end": "2026.12.20",
-   "benefitHints": [],
-   "desc": "키움 DRX LoL 사인회 응모 이벤트",
-   "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "id": "cf2f37d7b6",
-   "institution": "키움증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "채널K 글로벌 유튜브 채널 구독 이벤트",
-   "start": "2026.12.07",
-   "end": "2026.12.20",
-   "benefitHints": [],
-   "desc": "채널K 글로벌 유튜브 채널 구독 이벤트",
-   "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "firstSeen": "2026-12-07"
-  },
-  {
    "id": "8f365f7198",
    "institution": "키움증권",
    "type": "증권사",
@@ -933,17 +707,17 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "e400181e18",
+   "id": "d58827fede",
    "institution": "키움증권",
    "type": "증권사",
    "categories": [
     "other"
    ],
-   "title": "해외선물 모의투자 체험",
+   "title": "원스크린 주문 화면 안내페이지",
    "start": "2026.10.15",
    "end": "2026.12.31",
    "benefitHints": [],
-   "desc": "해외선물 모의투자 체험",
+   "desc": "원스크린 주문 화면 안내페이지",
    "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "firstSeen": "2026-12-06"
@@ -965,17 +739,17 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "d58827fede",
+   "id": "e400181e18",
    "institution": "키움증권",
    "type": "증권사",
    "categories": [
     "other"
    ],
-   "title": "원스크린 주문 화면 안내페이지",
+   "title": "해외선물 모의투자 체험",
    "start": "2026.10.15",
    "end": "2026.12.31",
    "benefitHints": [],
-   "desc": "원스크린 주문 화면 안내페이지",
+   "desc": "해외선물 모의투자 체험",
    "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "firstSeen": "2026-12-06"
@@ -992,6 +766,22 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "발행어음 이벤트",
+   "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
+   "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "b07cd1a813",
+   "institution": "키움증권",
+   "type": "증권사",
+   "categories": [
+    "irp"
+   ],
+   "title": "퇴직연금 DC 이벤트",
+   "start": "2026.10.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "퇴직연금 DC 이벤트",
    "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "firstSeen": "2026-12-06"
@@ -1041,22 +831,6 @@
    "end": "2026.12.31",
    "benefitHints": [],
    "desc": "미성년자 생애최초 신규고객 이벤트(더모으기 쿠폰)",
-   "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "b07cd1a813",
-   "institution": "키움증권",
-   "type": "증권사",
-   "categories": [
-    "irp"
-   ],
-   "title": "퇴직연금 DC 이벤트",
-   "start": "2026.10.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "퇴직연금 DC 이벤트",
    "url": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "listUrl": "https://www3.kiwoom.com/h/customer/event/VIngEventView?dummyVal=0",
    "firstSeen": "2026-12-06"
@@ -2309,24 +2083,6 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "id": "5a84d3cc16",
-   "institution": "KB국민은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "【KB국민은행 X KB국민카드】 카드 미션 달성하고 3만원 상품권 받기",
-   "start": "2026.11.01",
-   "end": "2026.12.31",
-   "benefitHints": [
-    "3만원"
-   ],
-   "desc": "",
-   "url": "https://omoney.kbstar.com/quics?page=C016559",
-   "listUrl": "https://omoney.kbstar.com/quics?page=C016559",
-   "firstSeen": "2026-12-19"
-  },
-  {
    "id": "59288238f4",
    "institution": "신한은행",
    "type": "은행",
@@ -2425,175 +2181,6 @@
    "url": "https://spot.wooribank.com/pot/Dream?withyou=EVEVT0001",
    "listUrl": "https://spot.wooribank.com/pot/Dream?withyou=EVEVT0001",
    "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "84768a2452",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "적립식펀드 이벤트펀드로 채우는 행복한 연말 적립식펀드 이벤트",
-   "start": "2026.12.01",
-   "end": "2026.12.21",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529836_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "93bc23196e",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "설레는 겨울 행운의 동전 찾기100% 랜덤캐시 + 보너스선물 2026년 12월 모바일 캘린더 이벤트",
-   "start": "2026.11.27",
-   "end": "2026.12.23",
-   "benefitHints": [
-    "100%"
-   ],
-   "desc": "이전 목록으로 이동 1 2 3 다음 목록으로 이동",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529792_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "759843de6d",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "투썸 스초생 먹을 사람~운세 쿠폰, 랜덤캐시도! 100% 당첨 연말 선물 뽑기 이벤트",
-   "start": "2026.12.07",
-   "end": "2026.12.27",
-   "benefitHints": [
-    "100%"
-   ],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529591_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "a291abef81",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "포트폴리오 투자하고,네이버페이 당첨 기회! 하나MP구독서비스 포트폴리오 매수 이벤트",
-   "start": "2026.12.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529842_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "b45fc2f770",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "irp"
-   ],
-   "title": "개인형IRP 투자하고,파리바게뜨 상품권 당첨 기회! 개인형IRP 펀드/ETF 순매수 이벤트",
-   "start": "2026.12.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529821_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "c20c96391a",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "별도장 꾸~욱 찍으면따~끈한 씨앗호떡이 무료! [놀이터] 12월 출석체크 이벤트",
-   "start": "2026.12.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529761_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "ac817e95c2",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "savings"
-   ],
-   "title": "신생아를 위한 NEW 적금출시알림 받고 한정판 선물! 2027년 새해 NEW 적금 출시이벤트",
-   "start": "2026.12.08",
-   "end": "2027.01.05",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529657_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "561649ae7e",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "하나은행 x 업비트배달의민족 1만원 100% 이벤트 배달의민족 1만원 100% 이벤트",
-   "start": "2026.12.11",
-   "end": "2027.01.10",
-   "benefitHints": [
-    "1만원",
-    "100%"
-   ],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529866_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "27b74be34e",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "irp"
-   ],
-   "title": "퇴직연금 우수사업자,기쁨을 Dream! 퇴직연금 우수사업자 선정기념 이벤트",
-   "start": "2026.12.08",
-   "end": "2027.01.29",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529677_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "cdd61cfc9b",
-   "institution": "하나은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "첫 국민연금은 하나은행으로~연금 받으면 최대 6만원 혜택! 첫 국민연금 약속하기 이벤트",
-   "start": "2026.12.15",
-   "end": "2027.06.22",
-   "benefitHints": [
-    "최대 6만원"
-   ],
-   "desc": "",
-   "url": "https://m.kebhana.com/cont/event/new/event01/1529890_152465.jsp",
-   "listUrl": "https://m.kebhana.com/cont/event/new/event01/index.jsp",
-   "firstSeen": "2026-12-17"
   },
   {
    "id": "df05f2f999",
@@ -3244,6 +2831,22 @@
    "firstSeen": "2026-12-10"
   },
   {
+   "id": "5e687084a1",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "K-패스 카드 신규발급하고5천원 캐시백 받자! 준법감시인 심의필. 2026-H-4916심의일자 2026.11.16 유효기일",
+   "start": "2026.11.16",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "415ef373d1",
    "institution": "BNK경남은행",
    "type": "은행",
@@ -3260,40 +2863,20 @@
    "firstSeen": "2026-12-19"
   },
   {
-   "id": "e7906ee1a6",
+   "id": "e9f4102370",
    "institution": "BNK경남은행",
    "type": "은행",
    "categories": [
     "other"
    ],
-   "title": "카드 자동납부로 편하게!최대 4.5만원 할인까지! 준법감시인 심의필. 2026-H-4704심의일자 2026.10.01 유효기일",
-   "start": "2026.10.01",
+   "title": "LG전자 Privilege경남은행 연회비 캐시백 준법감시인 심의필. 2026-H-4902심의일자 2026.11.12 유효기일",
+   "start": "2026.11.12",
    "end": "2026.12.31",
-   "benefitHints": [
-    "최대 4.5만원"
-   ],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "080a7a1e34",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "모두의그린카드 발급하고연회비 1만원 캐시백 준법감시인 심의필. 2026-H-4733심의일자 2026.10.07 유효기일",
-   "start": "2026.10.07",
-   "end": "2026.12.31",
-   "benefitHints": [
-    "1만원"
-   ],
+   "benefitHints": [],
    "desc": "이벤트 캐시백부터 경품까지다양한 혜택이 있어요",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-19"
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "6f4f69a071",
