@@ -1,12 +1,12 @@
 {
- "crawledAt": "2026-12-25 01:08 KST",
+ "crawledAt": "2026-12-25 11:15 KST",
  "summary": {
-  "isa": 7,
-  "pension": 10,
-  "irp": 6,
-  "cma": 4,
-  "savings": 14,
-  "other": 137
+  "isa": 8,
+  "pension": 12,
+  "irp": 8,
+  "cma": 5,
+  "savings": 15,
+  "other": 141
  },
  "sources": [
   {
@@ -23,9 +23,9 @@
    "type": "증권사",
    "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
    "ok": true,
-   "error": "페이지 내용이 거의 없음 — URL 변경/차단 확인 필요",
+   "error": "",
    "note": "",
-   "count": 0
+   "count": 10
   },
   {
    "name": "NH투자증권",
@@ -335,6 +335,167 @@
   }
  ],
  "events": [
+  {
+   "id": "1dab7afee0",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "주식모으기 이벤트 시즌3",
+   "start": "2026.11.03",
+   "end": "2026.12.29",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "0be90d83a9",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "Open API 미국주식 Rest API 유량확대 이벤트",
+   "start": "2026.11.18",
+   "end": "2026.12.30",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "4e40498755",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "cma",
+    "savings"
+   ],
+   "title": "뱅키스 특판 발행어음 이벤트",
+   "start": "2026.05.26",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "b9073e4804",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "4분기 국내 채권을 THE하다 이벤트",
+   "start": "2026.10.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "a368570eec",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "pension"
+   ],
+   "title": "개인연금 대고객 이벤트",
+   "start": "2026.10.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "7007adc9c6",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "irp"
+   ],
+   "title": "IRP 대고객 이벤트",
+   "start": "2026.10.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "daee681677",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "pension"
+   ],
+   "title": "개인연금 운용사 ETF 매수 이벤트",
+   "start": "2026.10.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "c2e9fc5468",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "irp"
+   ],
+   "title": "퇴직연금 운용사 ETF 매수 이벤트",
+   "start": "2026.10.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "처음으로 이전으로 현재페이지1 2 다음으로 마지막으로",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "43a1264a32",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "isa"
+   ],
+   "title": "뱅키스 ISA중개형 이벤트",
+   "start": "2026.12.01",
+   "end": "2027.01.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "afec020174",
+   "institution": "한국투자증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "Open API 유량확대 이벤트 시즌2",
+   "start": "2026.12.21",
+   "end": "2027.12.30",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "listUrl": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "firstSeen": "2026-12-25"
+  },
   {
    "id": "2f725f9951",
    "institution": "하나증권",
@@ -2680,20 +2841,22 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "415ef373d1",
+   "id": "e7906ee1a6",
    "institution": "BNK경남은행",
    "type": "은행",
    "categories": [
     "other"
    ],
-   "title": "경남은행 BC카드울산 라운딩 할인받자! 준법감시인 심의필. 2026-H-4882심의일자 2026.11.09 유효기일",
-   "start": "2026.11.09",
+   "title": "카드 자동납부로 편하게!최대 4.5만원 할인까지! 준법감시인 심의필. 2026-H-4704심의일자 2026.10.01 유효기일",
+   "start": "2026.10.01",
    "end": "2026.12.31",
-   "benefitHints": [],
+   "benefitHints": [
+    "최대 4.5만원"
+   ],
    "desc": "",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "5e687084a1",
