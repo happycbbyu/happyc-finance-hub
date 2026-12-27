@@ -1,12 +1,12 @@
 {
- "crawledAt": "2026-12-27 00:33 KST",
+ "crawledAt": "2026-12-27 10:16 KST",
  "summary": {
-  "isa": 7,
-  "pension": 10,
+  "isa": 6,
+  "pension": 9,
   "irp": 6,
   "cma": 4,
-  "savings": 14,
-  "other": 131
+  "savings": 13,
+  "other": 123
  },
  "sources": [
   {
@@ -130,10 +130,10 @@
    "name": "교보증권",
    "type": "증권사",
    "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 10
+   "count": 0
   },
   {
    "name": "한화투자증권",
@@ -1095,167 +1095,6 @@
    "url": "https://home.imeritz.com/mobile/content/support/event_list.html",
    "listUrl": "https://home.imeritz.com/mobile/content/support/event_list.html",
    "firstSeen": "2026-12-26"
-  },
-  {
-   "id": "d239bfeb05",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "지난 이벤트 진행중세미나 지난 세미나",
-   "start": "2026.11.02",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "전체 글로벌 국내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-11-02"
-  },
-  {
-   "id": "af3ef841c0",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "전체 글로벌 국내",
-   "start": "2026.11.02",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-11-02"
-  },
-  {
-   "id": "e9161761fb",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "pension",
-    "savings"
-   ],
-   "title": "연금저축 이벤트",
-   "start": "2026.11.02",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "연금저축 이벤트 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-11-02"
-  },
-  {
-   "id": "80313051f5",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "참여만해도 스톡나우 Pro 구독권 무료 증정!",
-   "start": "2026.07.06",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "이벤트 참여만해도 스톡나우 Pro 구독권 무료 증정! 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-09-24"
-  },
-  {
-   "id": "5f0c9737d2",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "국내 선물옵션 알아보기",
-   "start": "2026.11.10",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "국내 선물옵션 알아보기 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "id": "9b5fbb2444",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "RIA계좌 매매수수료 우대 이벤트",
-   "start": "2026.04.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "RIA계좌 매매수수료 우대 이벤트 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-09-24"
-  },
-  {
-   "id": "5c635bc0e1",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "국내 파생상품 OX퀴즈",
-   "start": "2026.11.10",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "국내 파생상품 OX퀴즈 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "id": "c0359094c8",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "isa"
-   ],
-   "title": "중개형 ISA 이벤트",
-   "start": "2026.01.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "중개형 ISA 이벤트 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-09-24"
-  },
-  {
-   "id": "67cc2f3728",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "2026년에는 우리, 카카오톡 친구해요",
-   "start": "2025.12.31",
-   "end": "2027.12.31",
-   "benefitHints": [],
-   "desc": "2026년에는 우리, 카카오톡 친구해요 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-09-24"
-  },
-  {
-   "id": "5724eb7f9c",
-   "institution": "교보증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "교보증권 인스타그램 팔로우해요",
-   "start": "2025.12.31",
-   "end": "2027.12.31",
-   "benefitHints": [],
-   "desc": "교보증권 인스타그램 팔로우해요 안내",
-   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "firstSeen": "2026-09-24"
   },
   {
    "id": "9bf38d46f4",
@@ -2582,38 +2421,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "5e687084a1",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "K-패스 카드 신규발급하고5천원 캐시백 받자! 준법감시인 심의필. 2026-H-4916심의일자 2026.11.16 유효기일",
-   "start": "2026.11.16",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-26"
-  },
-  {
-   "id": "e9f4102370",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "LG전자 Privilege경남은행 연회비 캐시백 준법감시인 심의필. 2026-H-4902심의일자 2026.11.12 유효기일",
-   "start": "2026.11.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-26"
-  },
-  {
    "id": "e7906ee1a6",
    "institution": "BNK경남은행",
    "type": "은행",
@@ -2626,10 +2433,42 @@
    "benefitHints": [
     "최대 4.5만원"
    ],
-   "desc": "마감임박이벤트 놓친 이벤트가 있다면 지금이 바로 참여 기회!",
+   "desc": "",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "415ef373d1",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "경남은행 BC카드울산 라운딩 할인받자! 준법감시인 심의필. 2026-H-4882심의일자 2026.11.09 유효기일",
+   "start": "2026.11.09",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "e9f4102370",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "LG전자 Privilege경남은행 연회비 캐시백 준법감시인 심의필. 2026-H-4902심의일자 2026.11.12 유효기일",
+   "start": "2026.11.12",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "마감임박이벤트 놓친 이벤트가 있다면 지금이 바로 참여 기회!",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-26"
   },
   {
    "id": "6f4f69a071",
