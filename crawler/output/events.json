@@ -1,12 +1,12 @@
 {
- "crawledAt": "2026-12-27 10:16 KST",
+ "crawledAt": "2026-12-28 00:54 KST",
  "summary": {
   "isa": 6,
-  "pension": 9,
+  "pension": 10,
   "irp": 6,
   "cma": 4,
-  "savings": 13,
-  "other": 123
+  "savings": 15,
+  "other": 124
  },
  "sources": [
   {
@@ -22,8 +22,8 @@
    "name": "한국투자증권",
    "type": "증권사",
    "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
-   "ok": true,
-   "error": "페이지 내용이 거의 없음 — URL 변경/차단 확인 필요",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
    "count": 0
   },
@@ -58,10 +58,10 @@
    "name": "하나증권",
    "type": "증권사",
    "url": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 12
+   "count": 0
   },
   {
    "name": "키움증권",
@@ -85,10 +85,10 @@
    "name": "메리츠증권",
    "type": "증권사",
    "url": "https://home.imeritz.com/mobile/content/support/event_list.html",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 1
+   "count": 0
   },
   {
    "name": "대신증권",
@@ -121,19 +121,19 @@
    "name": "유안타증권",
    "type": "증권사",
    "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "ok": true,
+   "error": "",
    "note": "",
-   "count": 0
+   "count": 6
   },
   {
    "name": "교보증권",
    "type": "증권사",
    "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "ok": true,
+   "error": "",
    "note": "",
-   "count": 0
+   "count": 10
   },
   {
    "name": "한화투자증권",
@@ -202,10 +202,10 @@
    "name": "KB국민은행",
    "type": "은행",
    "url": "https://omoney.kbstar.com/quics?page=C016559",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
    "note": "",
-   "count": 1
+   "count": 0
   },
   {
    "name": "신한은행",
@@ -335,200 +335,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2f725f9951",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "웰컴쿠폰 최대 4만원 혜택",
-   "start": "2026.11.12",
-   "end": "2026.12.30",
-   "benefitHints": [
-    "최대 4만원"
-   ],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=721&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "be700ac212",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "로보트 태권브이 여의도 출동 V-대작전!",
-   "start": "2026.11.19",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=725&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "bbe9b1a17f",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "MOVING카드 추가 적립 이벤트",
-   "start": "2026.11.11",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=723&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "92d98fcc35",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "계좌개설 이벤트",
-   "start": "2026.11.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=722&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "ac26d8158c",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "ETF 자산모으기 이벤트",
-   "start": "2026.11.20",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=720&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "7070f0871c",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "대여서비스 신규가입 이벤트",
-   "start": "2026.09.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=709&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "b0bfced700",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "irp"
-   ],
-   "title": "IRP 신규 & 순증 이벤트",
-   "start": "2026.07.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=697&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "33b667782c",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "pension"
-   ],
-   "title": "개인연금 순증 이벤트",
-   "start": "2026.07.01",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=696&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "5e32d15ca0",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "상승률 상위 맞히기 이벤트",
-   "start": "2026.03.26",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=666&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "db19de57db",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "휴면 손님 혜택 이벤트",
-   "start": "2026.09.16",
-   "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "사이드바 열기",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=648&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "fb676b73fc",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "other"
-   ],
-   "title": "화면 확대 / 축소 방법 안내",
-   "start": "2026.12.08",
-   "end": "2027.01.31",
-   "benefitHints": [],
-   "desc": "이벤트",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "5f22a25a34",
-   "institution": "하나증권",
-   "type": "증권사",
-   "categories": [
-    "isa"
-   ],
-   "title": "ISA 이벤트",
-   "start": "2026.12.08",
-   "end": "2027.01.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.hanaw.com/corebbs5/eventNIng/view/view.cmd?bbsSeq=727&startDate=00000000&endDate=20261227&searchType=&curPage=1",
-   "listUrl": "https://www.hanaw.com/corebbs5/eventNIng/list/list.cmd",
-   "firstSeen": "2026-12-22"
-  },
   {
    "id": "2a77f864df",
    "institution": "키움증권",
@@ -1081,20 +887,270 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "2685ad5f4e",
-   "institution": "메리츠증권",
+   "id": "f93c7fd58c",
+   "institution": "유안타증권",
    "type": "증권사",
    "categories": [
     "other"
    ],
-   "title": "점검 기간 ※ 점검 일정은 진행 상황에 따라 변경될 수 있습니다.",
-   "start": "2026.12.25",
-   "end": "2026.12.27",
+   "title": "Everyday 이벤트 매일 주식쿠폰 5만원(선착순) 신규/휴면고객 조건 충족 시 증정(쿠폰받기 필수) DATE 자세히보기",
+   "start": "2026.06.01",
+   "end": "2026.12.30",
+   "benefitHints": [
+    "5만원"
+   ],
+   "desc": "국내주식 Everyday 이벤트",
+   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "bd202b1b84",
+   "institution": "유안타증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "유안타체크카드 리프레시 캐시백 릴레이 [시즌2] 백화점/아울렛 7천원, 패션 6천원, 올리브영 4천원 전원실적 상관없이, 블랙or핑크(신규/기존)로 업종별 최소금액 결제시 DATE 자세히보기",
+   "start": "2026.11.01",
+   "end": "2026.12.31",
    "benefitHints": [],
-   "desc": "점검 내용 홈페이지 서비스 이용 일시 중단",
-   "url": "https://home.imeritz.com/mobile/content/support/event_list.html",
-   "listUrl": "https://home.imeritz.com/mobile/content/support/event_list.html",
-   "firstSeen": "2026-12-26"
+   "desc": "유안타체크카드 리프레시 캐시백 릴레이 [시즌2]",
+   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "76f5d8ddb5",
+   "institution": "유안타증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "국내파생 온라인 매매수수료 우대 이벤트 국내파생 신규/휴면 고객이라면? 90일간 주/야간 온라인 매매수수료 우대!(이벤트 신청 필수) DATE 자세히보기",
+   "start": "2026.09.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "국내파생 온라인 매매수수료 우대 이벤트",
+   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "c034e79e66",
+   "institution": "유안타증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "온라인 거래수수료 특별우대 (365일) 신규/휴면고객 (이벤트 신청 필수) 코스피/코스닥 0.0036396% ETF/ETN/ELW 0.0042087% DATE 자세히보기",
+   "start": "2026.07.10",
+   "end": "2026.12.31",
+   "benefitHints": [
+    "0.0036396%",
+    "0.0042087%"
+   ],
+   "desc": "온라인 거래수수료 특별우대 (365일)",
+   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "cda9804954",
+   "institution": "유안타증권",
+   "type": "증권사",
+   "categories": [
+    "pension",
+    "savings"
+   ],
+   "title": "연금저축 개설/입금 이벤트 연금저축계좌 처음 만들거나 이미 보유한 분이라면 누구나! 미성년 고객이 계좌 만들면 5천원 더 드려요! DATE 자세히보기",
+   "start": "2026.12.18",
+   "end": "2027.02.28",
+   "benefitHints": [],
+   "desc": "연금저축 개설/입금 이벤트",
+   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "caed8b337d",
+   "institution": "유안타증권",
+   "type": "증권사",
+   "categories": [
+    "irp"
+   ],
+   "title": "IRP 개설/납입 이벤트 IRP계좌 처음 만들거나 이미 보유한 분이라면 누구나! 계좌 만들고 1만원 이상 납입하면 커피 100% 드려요 DATE 자세히보기",
+   "start": "2026.12.07",
+   "end": "2027.02.28",
+   "benefitHints": [
+    "1만원",
+    "100%"
+   ],
+   "desc": "IRP 개설/납입 이벤트",
+   "url": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "listUrl": "https://www.myasset.com/myasset/hello/event/CU_0203000_T1.cmd",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "d239bfeb05",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "지난 이벤트 진행중세미나 지난 세미나",
+   "start": "2026.11.02",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "전체 글로벌 국내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "af3ef841c0",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "전체 글로벌 국내",
+   "start": "2026.11.02",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "e9161761fb",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "pension",
+    "savings"
+   ],
+   "title": "연금저축 이벤트",
+   "start": "2026.11.02",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "연금저축 이벤트 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "80313051f5",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "참여만해도 스톡나우 Pro 구독권 무료 증정!",
+   "start": "2026.07.06",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "이벤트 참여만해도 스톡나우 Pro 구독권 무료 증정! 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "5f0c9737d2",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "국내 선물옵션 알아보기",
+   "start": "2026.11.10",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "국내 선물옵션 알아보기 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "9b5fbb2444",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "RIA계좌 매매수수료 우대 이벤트",
+   "start": "2026.04.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "RIA계좌 매매수수료 우대 이벤트 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "5c635bc0e1",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "국내 파생상품 OX퀴즈",
+   "start": "2026.11.10",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "국내 파생상품 OX퀴즈 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "c0359094c8",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "isa"
+   ],
+   "title": "중개형 ISA 이벤트",
+   "start": "2026.01.01",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "중개형 ISA 이벤트 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "67cc2f3728",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "2026년에는 우리, 카카오톡 친구해요",
+   "start": "2025.12.31",
+   "end": "2027.12.31",
+   "benefitHints": [],
+   "desc": "2026년에는 우리, 카카오톡 친구해요 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "5724eb7f9c",
+   "institution": "교보증권",
+   "type": "증권사",
+   "categories": [
+    "other"
+   ],
+   "title": "교보증권 인스타그램 팔로우해요",
+   "start": "2025.12.31",
+   "end": "2027.12.31",
+   "benefitHints": [],
+   "desc": "교보증권 인스타그램 팔로우해요 안내",
+   "url": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "listUrl": "https://m.iprovest.com/weblogic/EventServlet/eventAll",
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "9bf38d46f4",
@@ -1787,24 +1843,6 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "id": "5a84d3cc16",
-   "institution": "KB국민은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "【KB국민은행 X KB국민카드】 카드 미션 달성하고 3만원 상품권 받기",
-   "start": "2026.11.01",
-   "end": "2026.12.31",
-   "benefitHints": [
-    "3만원"
-   ],
-   "desc": "",
-   "url": "https://omoney.kbstar.com/quics?page=C016559",
-   "listUrl": "https://omoney.kbstar.com/quics?page=C016559",
-   "firstSeen": "2026-12-22"
-  },
-  {
    "id": "32d3cb6468",
    "institution": "신한은행",
    "type": "은행",
@@ -2421,6 +2459,22 @@
    "firstSeen": "2026-12-10"
   },
   {
+   "id": "5722c762f3",
+   "institution": "BNK경남은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "배달 주문할때는경남 BC카드로 할인받깨비! 준법감시인 심의필. 2026-H-4584심의일자 2026.08.31 유효기일",
+   "start": "2026.08.31",
+   "end": "2026.12.31",
+   "benefitHints": [],
+   "desc": "",
+   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
+   "firstSeen": "2026-12-28"
+  },
+  {
    "id": "e7906ee1a6",
    "institution": "BNK경남은행",
    "type": "은행",
@@ -2439,36 +2493,22 @@
    "firstSeen": "2026-12-25"
   },
   {
-   "id": "415ef373d1",
+   "id": "080a7a1e34",
    "institution": "BNK경남은행",
    "type": "은행",
    "categories": [
     "other"
    ],
-   "title": "경남은행 BC카드울산 라운딩 할인받자! 준법감시인 심의필. 2026-H-4882심의일자 2026.11.09 유효기일",
-   "start": "2026.11.09",
+   "title": "모두의그린카드 발급하고연회비 1만원 캐시백 준법감시인 심의필. 2026-H-4733심의일자 2026.10.07 유효기일",
+   "start": "2026.10.07",
    "end": "2026.12.31",
-   "benefitHints": [],
-   "desc": "",
-   "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-27"
-  },
-  {
-   "id": "e9f4102370",
-   "institution": "BNK경남은행",
-   "type": "은행",
-   "categories": [
-    "other"
+   "benefitHints": [
+    "1만원"
    ],
-   "title": "LG전자 Privilege경남은행 연회비 캐시백 준법감시인 심의필. 2026-H-4902심의일자 2026.11.12 유효기일",
-   "start": "2026.11.12",
-   "end": "2026.12.31",
-   "benefitHints": [],
    "desc": "마감임박이벤트 놓친 이벤트가 있다면 지금이 바로 참여 기회!",
    "url": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
    "listUrl": "https://www.knbank.co.kr/ib20/mnu/BHPOLY000000000",
-   "firstSeen": "2026-12-26"
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "6f4f69a071",
@@ -2678,22 +2718,6 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "7212d30adc",
-   "institution": "전북은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "JB카드 문화공연 입장권 할인(졸탄쇼, 보물찾기)",
-   "start": "2026.12.01",
-   "end": "2026.12.27",
-   "benefitHints": [],
-   "desc": "JB카드 문화공연 입장권 할인(졸탄쇼, 보물찾기)이벤트관련 배너입니다.",
-   "url": "https://www.jbbank.co.kr/commonevents.act",
-   "listUrl": "https://www.jbbank.co.kr/commonevents.act",
-   "firstSeen": "2026-12-15"
-  },
-  {
    "id": "87fc889ded",
    "institution": "전북은행",
    "type": "은행",
@@ -2740,6 +2764,24 @@
    "url": "https://www.jbbank.co.kr/commonevents.act",
    "listUrl": "https://www.jbbank.co.kr/commonevents.act",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "6b23449d28",
+   "institution": "전북은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "자동차 FLEX하고 최대 1.6% 캐시백 받자!",
+   "start": "2026.07.20",
+   "end": "2026.12.31",
+   "benefitHints": [
+    "최대 1.6%"
+   ],
+   "desc": "자동차 FLEX하고 최대 1.6% 캐시백 받자!이벤트관련 배너입니다.",
+   "url": "https://www.jbbank.co.kr/commonevents.act",
+   "listUrl": "https://www.jbbank.co.kr/commonevents.act",
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "7b0c6c513a",
