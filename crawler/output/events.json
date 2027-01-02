@@ -1,5 +1,5 @@
 {
- "crawledAt": "2027-01-02 02:07 KST",
+ "crawledAt": "2027-01-02 11:30 KST",
  "summary": {
   "isa": 3,
   "pension": 0,
@@ -657,22 +657,6 @@
    "firstSeen": "2027-01-01"
   },
   {
-   "id": "5f08562958",
-   "institution": "IBK기업은행",
-   "type": "은행",
-   "categories": [
-    "other"
-   ],
-   "title": "2027년 IBK영유아청소년 금융바우처",
-   "start": "2027.01.01",
-   "end": "2027.12.31",
-   "benefitHints": [],
-   "desc": "2027년 IBK영유아청소년 금융바우처",
-   "url": "https://www.ibk.co.kr/event/ingDetailEvent.ibk?evnt_srno=103666&evnt_dscd=H&pageId=CM01060100",
-   "listUrl": "https://www.ibk.co.kr/event/ingListEvent.ibk?pageId=CM01060100&evnt_dscd=H",
-   "firstSeen": "2027-01-01"
-  },
-  {
    "id": "511fc5d48b",
    "institution": "IBK기업은행",
    "type": "은행",
@@ -685,6 +669,22 @@
    "benefitHints": [],
    "desc": "2027년 IBK청년 금융바우처",
    "url": "https://www.ibk.co.kr/event/ingDetailEvent.ibk?evnt_srno=103665&evnt_dscd=H&pageId=CM01060100",
+   "listUrl": "https://www.ibk.co.kr/event/ingListEvent.ibk?pageId=CM01060100&evnt_dscd=H",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "5f08562958",
+   "institution": "IBK기업은행",
+   "type": "은행",
+   "categories": [
+    "other"
+   ],
+   "title": "2027년 IBK영유아청소년 금융바우처",
+   "start": "2027.01.01",
+   "end": "2027.12.31",
+   "benefitHints": [],
+   "desc": "2027년 IBK영유아청소년 금융바우처",
+   "url": "https://www.ibk.co.kr/event/ingDetailEvent.ibk?evnt_srno=103666&evnt_dscd=H&pageId=CM01060100",
    "listUrl": "https://www.ibk.co.kr/event/ingListEvent.ibk?pageId=CM01060100&evnt_dscd=H",
    "firstSeen": "2027-01-01"
   },
